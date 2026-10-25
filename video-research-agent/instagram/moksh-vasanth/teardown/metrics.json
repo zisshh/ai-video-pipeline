@@ -1,0 +1,123 @@
+[
+  {
+    "id": "DAlW4CKvT2n",
+    "views": null,
+    "vs_median": null,
+    "duration_s": 42.7,
+    "words": 177,
+    "wpm": 249,
+    "wpm_thirds": [
+      249,
+      253,
+      249
+    ],
+    "first_word_at": 0.0,
+    "sentences": 13,
+    "sent_len_median": 10,
+    "sent_len_range": [
+      5,
+      26
+    ],
+    "pause_median_ms": 190,
+    "pauses_over_300ms": 5,
+    "pauses_per_min": 7.0,
+    "longest_pause_s": 0.48,
+    "filler_rate_per_100w": 2.8,
+    "hype_hits": {
+      "wild": 1
+    },
+    "you": 0,
+    "i": 19,
+    "we": 0,
+    "you_per_100w": 0.0,
+    "top_ngrams": [
+      "over the years"
+    ],
+    "hook_text": "As a 20 -year -old, clarity of thought is my superpower. When I",
+    "close_text": "than being smart and it's a skill I definitely wasn't born with. I've honed over the years. Although I still have a long way to go."
+  },
+  {
+    "id": "Dc8DstgKXg-",
+    "views": null,
+    "vs_median": null,
+    "duration_s": 53.2,
+    "words": 213,
+    "wpm": 240,
+    "wpm_thirds": [
+      268,
+      244,
+      213
+    ],
+    "first_word_at": 0.0,
+    "sentences": 10,
+    "sent_len_median": 17.5,
+    "sent_len_range": [
+      7,
+      41
+    ],
+    "pause_median_ms": 100,
+    "pauses_over_300ms": 2,
+    "pauses_per_min": 2.3,
+    "longest_pause_s": 0.36,
+    "filler_rate_per_100w": 2.3,
+    "hype_hits": {
+      "insane": 1
+    },
+    "you": 4,
+    "i": 16,
+    "we": 1,
+    "you_per_100w": 1.9,
+    "top_ngrams": [
+      "with my dad",
+      "safe to say"
+    ],
+    "hook_text": "I was having this conversation with my father when I'm traveling",
+    "close_text": "I had personal brand. Yeah, you are sleeping on a goldman if you're not documenting your life."
+  },
+  {
+    "id": "DdD_3gkq9YS",
+    "views": null,
+    "vs_median": null,
+    "duration_s": 80.8,
+    "words": 357,
+    "wpm": 265,
+    "wpm_thirds": [
+      263,
+      238,
+      296
+    ],
+    "first_word_at": 0.0,
+    "sentences": 8,
+    "sent_len_median": 46.5,
+    "sent_len_range": [
+      5,
+      99
+    ],
+    "pause_median_ms": 190,
+    "pauses_over_300ms": 15,
+    "pauses_per_min": 11.1,
+    "longest_pause_s": 0.58,
+    "filler_rate_per_100w": 1.7,
+    "hype_hits": {},
+    "you": 15,
+    "i": 17,
+    "we": 1,
+    "you_per_100w": 4.2,
+    "top_ngrams": [
+      "be a part",
+      "a part of",
+      "part of that",
+      "an upward trajectory",
+      "be a part of",
+      "a part of that",
+      "be a part of that",
+      "is when people",
+      "when people see",
+      "people see you",
+      "they want to",
+      "want to be"
+    ],
+    "hook_text": "Now, there's this rule in marketing that I've learned over the last",
+    "close_text": "keep giving this person feedback, there's an upward trajectory to be unlocked there and I can be a part of that. I can write that way."
+  }
+]

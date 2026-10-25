@@ -1,0 +1,44 @@
+{
+  "handle": "moksh-vasanth",
+  "videos": 1,
+  "aspect": "9:16",
+  "pace": {
+    "wpm": 250,
+    "max_pause_s": 0.36,
+    "cuts_per_10s": 6.08,
+    "median_shot_s": 1.46
+  },
+  "zoom": {
+    "per_min": 0.0,
+    "kind": null,
+    "scale": 1.0,
+    "duration_s": 0.0,
+    "on": null
+  },
+  "captions": {
+    "present": true,
+    "words_per_caption": 5,
+    "y_pct": 27,
+    "size_pct": 1.5,
+    "case": "upper",
+    "font_match": "Arimo",
+    "weight": 700,
+    "color": "#FFFFFF",
+    "highlight_color": null,
+    "stroke": false,
+    "box": false,
+    "animation": "none"
+  },
+  "style": "voiceover-montage",
+  "source_ids": [
+    "DAlW4CKvT2n"
+  ],
+  "zoom_measured": {
+    "per_min": 9.8,
+    "kind": "punch",
+    "scale": 2.0,
+    "duration_s": 0.0,
+    "on": "every_cut"
+  },
+  "zoom_note": "Measured punches (2.0x/0.5x) sit exactly on cuts between different shots: they are cuts, not zooms. Real zoom: none."
+}

@@ -1,0 +1,125 @@
+{
+  "id": "DAlW4CKvT2n",
+  "duration_s": 42.79,
+  "fps": 23.976,
+  "width": 720,
+  "height": 1280,
+  "cuts": [
+    1.21,
+    2.753,
+    4.421,
+    6.84,
+    8.05,
+    9.092,
+    11.428,
+    12.846,
+    14.473,
+    16.016,
+    18.393,
+    20.187,
+    21.48,
+    22.147,
+    23.565,
+    25.192,
+    26.568,
+    28.028,
+    28.779,
+    29.78,
+    31.031,
+    32.407,
+    34.66,
+    36.995,
+    39.373,
+    40.249
+  ],
+  "shots_s": [
+    1.21,
+    1.543,
+    1.668,
+    2.419,
+    1.21,
+    1.042,
+    2.336,
+    1.418,
+    1.627,
+    1.543,
+    2.377,
+    1.794,
+    1.293,
+    0.667,
+    1.418,
+    1.627,
+    1.376,
+    1.46,
+    0.751,
+    1.001,
+    1.251,
+    1.376,
+    2.253,
+    2.335,
+    2.378,
+    0.876,
+    2.543
+  ],
+  "cuts_per_10s": 6.08,
+  "median_shot_s": 1.46,
+  "zooms": [
+    {
+      "t": 6.84,
+      "kind": "punch",
+      "scale": 2.0,
+      "duration_s": 0.0,
+      "on_cut": true
+    },
+    {
+      "t": 9.092,
+      "kind": "punch",
+      "scale": 2.0,
+      "duration_s": 0.0,
+      "on_cut": true
+    },
+    {
+      "t": 12.888,
+      "kind": "push",
+      "scale": 1.04,
+      "duration_s": 1.0,
+      "on_cut": false
+    },
+    {
+      "t": 18.435,
+      "kind": "push",
+      "scale": 0.89,
+      "duration_s": 1.5,
+      "on_cut": false
+    },
+    {
+      "t": 28.028,
+      "kind": "punch",
+      "scale": 0.5,
+      "duration_s": 0.0,
+      "on_cut": true
+    },
+    {
+      "t": 32.407,
+      "kind": "punch",
+      "scale": 2.0,
+      "duration_s": 0.0,
+      "on_cut": true
+    },
+    {
+      "t": 34.66,
+      "kind": "punch",
+      "scale": 0.5,
+      "duration_s": 0.0,
+      "on_cut": true
+    }
+  ],
+  "zooms_per_min": 9.8,
+  "sheets": [
+    "/Users/rits/development/ai-video-editor/creator-teardowns/moksh-vasanth/sheets/DAlW4CKvT2n-01.jpg",
+    "/Users/rits/development/ai-video-editor/creator-teardowns/moksh-vasanth/sheets/DAlW4CKvT2n-02.jpg",
+    "/Users/rits/development/ai-video-editor/creator-teardowns/moksh-vasanth/sheets/DAlW4CKvT2n-03.jpg",
+    "/Users/rits/development/ai-video-editor/creator-teardowns/moksh-vasanth/sheets/DAlW4CKvT2n-04.jpg",
+    "/Users/rits/development/ai-video-editor/creator-teardowns/moksh-vasanth/sheets/DAlW4CKvT2n-05.jpg"
+  ]
+}

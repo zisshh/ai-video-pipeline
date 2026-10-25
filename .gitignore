@@ -1,0 +1,19 @@
+# macOS and tool state
+.DS_Store
+.omc/
+**/.claude/settings.local.json
+__pycache__/
+.pytest_cache/
+.coverage
+
+# Large or downloadable: the whisper model (setup downloads it)
+video-research-agent/models/*.bin
+
+# Downloaded creator videos and audio made from them: re-create with the pipeline
+video-research-agent/*/*/media/
+video-research-agent/*/*/audio/
+video-research-agent/*/*/teardown/video/*.mp4
+
+# Your own edits and footage never go in the repo
+ai-video-editor/edits/
+ai-video-editor/inputs/

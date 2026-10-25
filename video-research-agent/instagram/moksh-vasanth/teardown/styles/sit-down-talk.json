@@ -1,0 +1,26 @@
+{
+  "handle": "moksh-vasanth",
+  "videos": 2,
+  "aspect": "9:16",
+  "pace": {
+    "wpm": 254,
+    "max_pause_s": 0.38,
+    "cuts_per_10s": 2.0,
+    "median_shot_s": 4.75
+  },
+  "zoom": {
+    "per_min": 6.3,
+    "kind": "push",
+    "scale": 1.06,
+    "duration_s": 1.0,
+    "on": "emphasis"
+  },
+  "captions": {
+    "present": false
+  },
+  "style": "sit-down-talk",
+  "source_ids": [
+    "Dc8DstgKXg-",
+    "DdD_3gkq9YS"
+  ]
+}

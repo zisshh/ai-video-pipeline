@@ -1,0 +1,141 @@
+{
+  "id": "Dc8DstgKXg-",
+  "duration_s": 53.26,
+  "fps": 23.976,
+  "width": 960,
+  "height": 720,
+  "cuts": [
+    1.251,
+    4.171,
+    4.796,
+    8.592,
+    10.385,
+    12.262,
+    14.139,
+    15.098,
+    16.934,
+    21.146,
+    24.191,
+    30.697,
+    34.368,
+    49.258,
+    49.967,
+    52.052
+  ],
+  "shots_s": [
+    1.251,
+    2.92,
+    0.625,
+    3.796,
+    1.793,
+    1.877,
+    1.877,
+    0.959,
+    1.836,
+    4.212,
+    3.045,
+    6.506,
+    3.671,
+    14.89,
+    0.709,
+    2.085,
+    1.212
+  ],
+  "cuts_per_10s": 3.0,
+  "median_shot_s": 1.88,
+  "zooms": [
+    {
+      "t": 0.083,
+      "kind": "push",
+      "scale": 1.12,
+      "duration_s": 1.0,
+      "on_cut": false
+    },
+    {
+      "t": 4.838,
+      "kind": "push",
+      "scale": 1.13,
+      "duration_s": 2.5,
+      "on_cut": false
+    },
+    {
+      "t": 16.934,
+      "kind": "punch",
+      "scale": 0.5,
+      "duration_s": 0.0,
+      "on_cut": true
+    },
+    {
+      "t": 19.311,
+      "kind": "punch",
+      "scale": 0.95,
+      "duration_s": 0.0,
+      "on_cut": false
+    },
+    {
+      "t": 21.146,
+      "kind": "punch",
+      "scale": 2.0,
+      "duration_s": 0.0,
+      "on_cut": true
+    },
+    {
+      "t": 25.275,
+      "kind": "push",
+      "scale": 0.94,
+      "duration_s": 1.5,
+      "on_cut": false
+    },
+    {
+      "t": 30.739,
+      "kind": "push",
+      "scale": 0.92,
+      "duration_s": 2.0,
+      "on_cut": false
+    },
+    {
+      "t": 36.954,
+      "kind": "push",
+      "scale": 1.04,
+      "duration_s": 1.0,
+      "on_cut": false
+    },
+    {
+      "t": 41.959,
+      "kind": "push",
+      "scale": 0.96,
+      "duration_s": 1.0,
+      "on_cut": false
+    },
+    {
+      "t": 42.96,
+      "kind": "push",
+      "scale": 1.06,
+      "duration_s": 1.5,
+      "on_cut": false
+    },
+    {
+      "t": 45.963,
+      "kind": "push",
+      "scale": 0.94,
+      "duration_s": 1.0,
+      "on_cut": false
+    },
+    {
+      "t": 46.964,
+      "kind": "push",
+      "scale": 1.15,
+      "duration_s": 1.5,
+      "on_cut": false
+    }
+  ],
+  "zooms_per_min": 13.5,
+  "sheets": [
+    "/Users/rits/development/ai-video-editor/creator-teardowns/moksh-vasanth/sheets/Dc8DstgKXg--01.jpg",
+    "/Users/rits/development/ai-video-editor/creator-teardowns/moksh-vasanth/sheets/Dc8DstgKXg--02.jpg",
+    "/Users/rits/development/ai-video-editor/creator-teardowns/moksh-vasanth/sheets/Dc8DstgKXg--03.jpg",
+    "/Users/rits/development/ai-video-editor/creator-teardowns/moksh-vasanth/sheets/Dc8DstgKXg--04.jpg",
+    "/Users/rits/development/ai-video-editor/creator-teardowns/moksh-vasanth/sheets/Dc8DstgKXg--05.jpg",
+    "/Users/rits/development/ai-video-editor/creator-teardowns/moksh-vasanth/sheets/Dc8DstgKXg--06.jpg"
+  ]
+}

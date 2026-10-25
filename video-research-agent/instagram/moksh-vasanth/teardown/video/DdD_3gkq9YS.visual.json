@@ -1,0 +1,58 @@
+{
+  "id": "DdD_3gkq9YS",
+  "duration_s": 80.87,
+  "fps": 23.976,
+  "width": 960,
+  "height": 720,
+  "cuts": [
+    1.627,
+    2.044,
+    2.794,
+    5.797,
+    14.139,
+    21.772,
+    34.701,
+    53.595
+  ],
+  "shots_s": [
+    1.627,
+    0.417,
+    0.75,
+    3.003,
+    8.342,
+    7.633,
+    12.929,
+    18.894,
+    27.277
+  ],
+  "cuts_per_10s": 0.99,
+  "median_shot_s": 7.63,
+  "zooms": [
+    {
+      "t": 0.083,
+      "kind": "push",
+      "scale": 0.94,
+      "duration_s": 1.0,
+      "on_cut": false
+    },
+    {
+      "t": 12.846,
+      "kind": "push",
+      "scale": 1.04,
+      "duration_s": 1.0,
+      "on_cut": false
+    }
+  ],
+  "zooms_per_min": 1.5,
+  "sheets": [
+    "/Users/rits/development/ai-video-editor/creator-teardowns/moksh-vasanth/sheets/DdD_3gkq9YS-01.jpg",
+    "/Users/rits/development/ai-video-editor/creator-teardowns/moksh-vasanth/sheets/DdD_3gkq9YS-02.jpg",
+    "/Users/rits/development/ai-video-editor/creator-teardowns/moksh-vasanth/sheets/DdD_3gkq9YS-03.jpg",
+    "/Users/rits/development/ai-video-editor/creator-teardowns/moksh-vasanth/sheets/DdD_3gkq9YS-04.jpg",
+    "/Users/rits/development/ai-video-editor/creator-teardowns/moksh-vasanth/sheets/DdD_3gkq9YS-05.jpg",
+    "/Users/rits/development/ai-video-editor/creator-teardowns/moksh-vasanth/sheets/DdD_3gkq9YS-06.jpg",
+    "/Users/rits/development/ai-video-editor/creator-teardowns/moksh-vasanth/sheets/DdD_3gkq9YS-07.jpg",
+    "/Users/rits/development/ai-video-editor/creator-teardowns/moksh-vasanth/sheets/DdD_3gkq9YS-08.jpg",
+    "/Users/rits/development/ai-video-editor/creator-teardowns/moksh-vasanth/sheets/DdD_3gkq9YS-09.jpg"
+  ]
+}
